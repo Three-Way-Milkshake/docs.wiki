@@ -1,1 +1,0 @@
-<img src="https://github.com/Three-Way-Milkshake/docs/blob/main/latex/images/logoTWM.png" width=200px height=auto>
