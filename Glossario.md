@@ -106,7 +106,7 @@
 ## A
 - **attività**: Insieme di una o più azioni il cui completamento porta ad un avanzamento nel complesso.
 
-- **agile**: Approccio stutturato e iterativo alla gestione dei progetti e alla sviluppo di software. Riconosce la volatilità dello sviluppo del prodotto e propone un metodo per permettere ai team di rispondere in maniera rapida a cambiamenti non pianificati e di produrre valore fin dalle prime iterazioni. Per maggiori dettagli**:  https://www.atlassian.com/agile/kanban/kanban-vs-scrum
+- **agile**: Approccio stutturato e iterativo alla gestione dei progetti e alla sviluppo di software. Riconosce la volatilità dello sviluppo del prodotto e propone un metodo per permettere ai team di rispondere in maniera rapida a cambiamenti non pianificati e di produrre valore fin dalle prime iterazioni. Per maggiori dettagli:  https://www.atlassian.com/agile/kanban/kanban-vs-scrum
 
 - **artefatto**: Sottoprodotto che viene realizzato durante lo sviluppo software. Sono artefatti i casi d'uso, i diagrammi delle classi, i modelli UML, il codice sorgente e la documentazione varia, che aiutano a descrivere la funzione, l'architettura e la progettazione del software.
 
