@@ -80,6 +80,7 @@
 - **TB**: techbase
 
 ## U
+- **UI**: User Interface
 - **UML**: Unified Modeling Language
 
 ## V
@@ -237,7 +238,9 @@
 - **stakeholder**: Tutti coloro che a vario titolo hanno influenza sul prodotto e sul progetto. Sono stakeholders il committente, il proponente, gli utenti, il team di sviluppo.
 
 ## T
-- **task**: Nel contesto del capitolato, con questo termine si identifica un compito da svolgere da parte di un unità (muletto) che consiste nel raggiungere un \\POI e caricare o scaricare la merce.
+- **task**: 
+  - (*Analisi dei Requisiti*) Nel contesto del capitolato, con questo termine si identifica un compito da svolgere da parte di un unità (muletto) che consiste nel raggiungere un POI e caricare o scaricare la merce;
+  - (*Piano di Qualifica*) Un compito che deve essere svolto, corrisponde ad un ticket in Jira.
 
 - **technology baseline**: Motiva le tecnologie, i framework, e le librerie selezionate per la realizzazione del prodotto. Ne dimostra adeguatezza e fattibilità, tramite un proof of concept coerente con gli obiettivi.
 
