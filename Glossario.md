@@ -208,6 +208,8 @@
 
 - **pull**: Comando di git che permette di aggiornare il proprio repo locale con i cambiamenti remoti.
 
+- **pull-request**: Consente di comunicare agli altri le modifiche che inviato ad un branch di una repo. Una volta aperta, si possono discutere e rivedere le potenziali modifiche con i collaboratori e aggiungere commit di follow-up prima di unire nel ramo di base. Maggiori informazioni [qui](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests).
+
 - **push**: Azione di git che permette di caricare le proprie modifiche locali sul server remoto condiviso del repository.
 
 ## Q
