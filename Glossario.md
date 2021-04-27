@@ -35,7 +35,7 @@
 ## J
 - **JiT**: Just in Time
 
-<details><summary>K L M N O  (vuote)</summary>
+<details><summary>K L M (vuote)</summary>
 
 ## K
 ...
@@ -46,13 +46,14 @@
 ## M
 ...
 
+</details>
+
 ## N
-...
+- **npm**: [node package manager](https://www.npmjs.com/)
 
 ## O
 ...
 
-</details>
 
 ## P
 - **PB**: prodbase
