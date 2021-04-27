@@ -10,6 +10,8 @@
 
 - **CPU**: Central Processing Unit
 
+- **CI**: Continuous Integration
+
 ## D
 ...
 
@@ -136,6 +138,9 @@
 
 - **cruscotto**: Interfaccia utente grafica che fornisce viste indicatori chiave di prestazione rilevanti per un particolare obiettivo o processo aziendale.
 
+- **code coverage**: Code coverage, o copertura del codice, viene solitamente definita come la percentuale di codice attraversato dei test rispetto al totale delle codice totale.
+
+
 ## D
 - **design pattern**: Soluzione progettuale generale ad un problema ricorrente.
 
@@ -154,6 +159,8 @@
 - **fase**: Segmento temporale contiguo che che presuppone uno stazionamento in uno stato o in una transizione di ciclo di vita.
 
 - **form**: Interfaccia di un programma che consente a un utente di inserire e inviare uno o più dati.
+
+- **framework**: Nello sviluppo software, un framework è un’architettura logica di supporto sul quale un software può essere progettato e realizzato, spesso facilitandone lo sviluppo da parte del programmatore.
 
 ## G
 - **gantt**: Diagramma per la pianificazione di un progetto. Esplicita le attività volte al suo svolgimento e per ognuna ne identifica data di inizio e di fine a seconda delle stime effettuate. Facilità la visualizzazione delle connessioni tra le attività e lo stato di avanzamento del progetto.
@@ -256,7 +263,7 @@
 <details><summary> U V (vuote)</summary>
 
 ## U
-- ...
+- **unita**: Mezzo comandato dal server o dall’operatore che si occupa di soddisfare dei determinati compiti nel magazzino, nel nostro caso rappresenta il muletto.
 
 ## V
 - ...
