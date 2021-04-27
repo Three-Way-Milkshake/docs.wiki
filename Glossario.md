@@ -140,6 +140,8 @@
 
 - **code coverage**: Code coverage, o copertura del codice, viene solitamente definita come la percentuale di codice attraversato dei test rispetto al totale delle codice totale.
 
+- **continuous integration**: è una pratica che si applica in contesti in cui lo sviluppo del software avviene attraverso un sistema di controllo versione. Consiste nell'allineamento frequente (ovvero "molte volte al giorno") dagli ambienti di lavoro degli sviluppatori verso l'ambiente condiviso.
+
 
 ## D
 - **design pattern**: Soluzione progettuale generale ad un problema ricorrente.
