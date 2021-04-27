@@ -176,7 +176,7 @@
 - ...
 
 ## M
-- **macroperiodo**: periodo che all'interno racchiude più periodi.
+- **macro periodo**: periodo che all'interno racchiude più periodi.
 
 - **milestone**: Pietra miliare, istante temporale su cui si misura l’avanzamento del progetto. Viene fissata nel futuro per stabilire un avanzamento atteso. Una buona milestone è delimitata per ampiezza ed ambizioni, misurabile in termini di tempo e impegno necessario per raggiungerla, traducibile in compiti assegnabili ai membri del team e coerente con le scadenze del progetto.
 
