@@ -144,7 +144,11 @@
 ## E
 - **efficacia**: Misura della capacità di raggiungere l'obiettivo prefissato.
 
+- **efficace**: vedi efficacia.
+
 - **efficienza**: Misura dell'abilità di raggiungere l'obiettivo impiegando le risorse in maniera ottimale.
+
+- **efficiente**: vedi efficienza.
 
 ## F
 - **fase**: Segmento temporale contiguo che che presuppone uno stazionamento in uno stato o in una transizione di ciclo di vita.
