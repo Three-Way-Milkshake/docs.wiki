@@ -82,6 +82,8 @@
 ## T
 - **TB**: techbase
 
+- **TLS**: Transport Layer Security
+
 ## U
 - **UI**: User Interface
 - **UML**: Unified Modeling Language
